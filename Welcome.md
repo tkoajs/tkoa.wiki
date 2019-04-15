@@ -1,0 +1,24 @@
+# T-Koa
+### T-Koa is a koa framework written in typescript.
+
+## Introduction
+**T-Koa is similar to koa and has almost no changes in functionality.**
+
+But you need to know some basic typescript and node.js programming knowledge.
+
+### More
+
+
+## Installation
+TKoa requires **typescript v3.1.0+** and **node v7.6.0+** for ES2015 and async function support.
+
+You can quickly install a supported version of node with your favorite version manager:
+
+```shell
+$ npm i tkoa
+$ node my-tkoa-app.js
+```
+
+### Version Choice
+T-Koa version -------- Koa version
+v1.0.X --------------- v2.7.0
