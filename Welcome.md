@@ -21,6 +21,26 @@ $ npm i tkoa
 $ node my-tkoa-app.js
 ```
 
+### Quick Start
+```typescript
+import tKoa = require('tkoa');
+
+interface ctx {
+    res: {
+        end: Function
+    }
+}
+
+const app = new tKoa();
+
+// response
+app.use((ctx: ctx) => {
+    ctx.res.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
 ### Version Choice
 T-Koa version -------- Koa version
 - v1.0.X --------------- v2.7.0
