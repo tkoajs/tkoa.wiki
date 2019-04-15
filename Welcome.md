@@ -7,7 +7,8 @@
 But you need to know some basic typescript and node.js programming knowledge.
 
 ### More
-
+T-koa has almost no change compared to koa, but you still have to know something:
+- Koa2 supports **Generator** middleware for koa1, but T-koa **does not support** Generator middleware since version 1.0.0.
 
 ## Installation
 TKoa requires **typescript v3.1.0+** and **node v7.6.0+** for ES2015 and async function support.
@@ -21,5 +22,4 @@ $ node my-tkoa-app.js
 
 ### Version Choice
 T-Koa version -------- Koa version
-
 - v1.0.X --------------- v2.7.0
