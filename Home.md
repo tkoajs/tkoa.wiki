@@ -2,7 +2,7 @@
 ### T-Koa is a koa framework written in typescript. ![typescript logo](https://raw.githubusercontent.com/tkoajs/tkoa/master/source/ts%20logo.png)
 
 ## Introduction
-**T-Koa is similar to koa and has almost no changes in functionality, so you can view the tutorial on the [koa official website](https://koajs.com/).** (Compared with koa, tkoa needs you to follow the typescript programming way, you can see the specific changes [here](baidu.com).)
+**T-Koa is similar to koa and has almost no changes in functionality, so you can view the tutorial on the [koa official website](https://koajs.com/).** (Compared with koa, tkoa needs you to follow the typescript programming way, you can see the specific changes [here](https://github.com/tkoajs/tkoa/wiki/Typescript-in-T-Koa).)
 
 But you need to know some basic typescript and node.js programming knowledge.
 
