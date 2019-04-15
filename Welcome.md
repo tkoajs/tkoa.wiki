@@ -1,5 +1,5 @@
-# T-Koa
-### T-Koa is a koa framework written in typescript.
+# 🌈 T-Koa
+### T-Koa is a koa framework written in typescript. ![typescript logo](https://raw.githubusercontent.com/tkoajs/tkoa/master/source/ts%20logo.png)
 
 ## Introduction
 **T-Koa is similar to koa and has almost no changes in functionality.**
