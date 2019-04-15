@@ -1,3 +1,3 @@
-[Home](https://github.com/tkoajs/tkoa/wiki/Welcome)
+[Home](https://github.com/tkoajs/tkoa/wiki/Home)
 
 [Typescript in T-Koa](https://github.com/tkoajs/tkoa/wiki/Typescript-in-T-Koa)
