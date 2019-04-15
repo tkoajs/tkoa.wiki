@@ -1,1 +1,1 @@
-[百度](www.baidu.com)
+[Welcome](https://github.com/tkoajs/tkoa/wiki/Welcome)
