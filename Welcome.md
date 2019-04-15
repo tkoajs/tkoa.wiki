@@ -21,4 +21,5 @@ $ node my-tkoa-app.js
 
 ### Version Choice
 T-Koa version -------- Koa version
-v1.0.X --------------- v2.7.0
+
+- v1.0.X --------------- v2.7.0
