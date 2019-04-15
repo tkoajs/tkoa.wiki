@@ -4,7 +4,7 @@
 ## Introduction
 **T-Koa is similar to koa and has almost no changes in functionality, so you can view the tutorial on the [koa official website](https://koajs.com/).** (Compared with koa, tkoa needs you to follow the typescript programming way, you can see the specific changes **[here](https://github.com/tkoajs/tkoa/wiki/Typescript-in-T-Koa)**.)
 
-But you need to know some basic typescript and node.js programming knowledge.
+And you need to know some basic typescript and node.js programming knowledge.
 
 ### More
 T-koa has almost no change compared to koa, but you still have to know something:
