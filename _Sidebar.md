@@ -13,3 +13,5 @@
 [第一个 T-Koa 应用](https://github.com/tkoajs/tkoa/wiki/第一个-T-Koa-应用)
 
 [T-Koa 中的 TypeScript](https://github.com/tkoajs/tkoa/wiki/T-Koa-中的-TypeScript)
+
+[链接](https://github.com/tkoajs/tkoa/wiki/链接)
