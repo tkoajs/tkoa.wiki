@@ -1,1 +1,1 @@
-test
+The Typescript version of t-koa is slightly different, you need to understand some types of values to work better.
