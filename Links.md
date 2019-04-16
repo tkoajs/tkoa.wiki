@@ -8,4 +8,4 @@ Community links to discover third-party middleware for T-Koa and Koa, full runna
 
 [Koa Middleware](https://github.com/koajs/koa/wiki)
 
-**#tkoajs on freenode**
+**#tkoajs @2019**
