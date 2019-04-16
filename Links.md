@@ -8,4 +8,6 @@ Community links to discover third-party middleware for T-Koa and Koa, full runna
 
 [Koa Middleware](https://github.com/koajs/koa/wiki)
 
+[Migrate existing JavaScript projects to TypeScript](https://www.typescriptlang.com/docs/handbook/migrating-from-javascript.html)
+
 **#tkoajs @2019**
