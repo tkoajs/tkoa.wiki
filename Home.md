@@ -18,6 +18,7 @@ You can quickly install a supported version of node with your favorite version m
 
 ```shell
 $ npm i tkoa
+$ tsc -t es6 -m commonjs my-tkoa-app.ts
 $ node my-tkoa-app.js
 ```
 
