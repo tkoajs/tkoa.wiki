@@ -8,3 +8,4 @@
 [Links](https://github.com/tkoajs/tkoa/wiki/Links)
 
 ## 中文
+[主页](https://github.com/tkoajs/tkoa/wiki/主页)
