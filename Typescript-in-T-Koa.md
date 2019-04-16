@@ -49,12 +49,12 @@ The following accessors and alias Request equivalents:
 * ctx.ip [string]
 * ctx.ips [object]
 * ctx.subdomains [object]
-* ctx.is()
-* ctx.accepts()
-* ctx.acceptsEncodings()
-* ctx.acceptsCharsets()
-* ctx.acceptsLanguages()
-* ctx.get()
+* ctx.is(types...)
+* ctx.accepts(types)
+* ctx.acceptsEncodings(types)
+* ctx.acceptsCharsets(charsets)
+* ctx.acceptsLanguages(types)
+* ctx.get(field)
 
 #### Response aliases
 The following accessors and alias Response equivalents:
@@ -142,10 +142,10 @@ ctx.type = '.png';
 ctx.type = 'png';
 ```
 * ctx.headerSent
-* ctx.redirect()
-* ctx.attachment()
-* ctx.set()
-* ctx.append()
-* ctx.remove()
+* ctx.redirect(url, [alt])
+* ctx.attachment([filename], [options])
+* ctx.set(field, value)
+* ctx.append(field, value)
+* ctx.remove(field)
 * ctx.lastModified=
 * ctx.etag=
