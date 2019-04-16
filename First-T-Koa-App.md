@@ -12,7 +12,7 @@ $ npm i typescript
 
 Next, you can create an `index.ts` file.
 
-And write the following in the index.ts file:
+And write the following in the `index.ts` file:
 
 ```typescript
 //import tkoa
