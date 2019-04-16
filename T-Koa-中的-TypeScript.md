@@ -188,4 +188,4 @@ app.use((ctx: {response: {end: Function}}) => {
 app.listen(3000);
 ```
 
-如果您了解需要更详细的信息，请访问 **[typescript官网](http://www.typescriptlang.org/)**
+如果您了解需要更详细的信息，请访问 **[typescript官网](https://www.tslang.cn/)**
