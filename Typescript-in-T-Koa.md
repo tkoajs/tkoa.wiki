@@ -149,3 +149,41 @@ ctx.type = 'png';
 * ctx.remove(field)
 * ctx.lastModified=
 * ctx.etag=
+
+## TypeScript
+In order to use typescript famous type checking, you need to define some interfaces:
+
+```typescript
+import tKoa = require('tkoa');
+
+// defined interface
+interface ctx {
+    response: {
+        end: Function
+    }
+}
+
+const app = new tKoa();
+
+// response
+app.use((ctx: ctx) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
+Or you can write like this:
+
+```typescript
+import tKoa = require('tkoa');
+
+const app = new tKoa();
+
+// response and defined interface
+app.use((ctx: {response: {end: Function}}) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
