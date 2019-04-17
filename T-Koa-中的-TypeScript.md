@@ -36,7 +36,7 @@ app.use((ctx: {response: {end: Function}}) => {
 app.listen(3000);
 ```
 
-如果你不需要良好的编码风格和类型检查，您也可以直接使用 `any` 类型：
+如果你不需要类型检查系统，您也可以直接使用 `any` 类型**（虽然我们并不推荐）**：
 
 ```typescript
 import tKoa = require('tkoa');
@@ -53,9 +53,9 @@ app.listen(3000);
 
 如果您了解需要更详细的信息，请访问 **[typescript官网](https://www.tslang.cn/)**
 
+## Context
 **由于t-koa是基于 TypeScript 的，所以您需要了解某些值的类型才能更好地工作：**
 
-## Context
 ### API
 * ctx.req [object]
 * ctx.res [object]
