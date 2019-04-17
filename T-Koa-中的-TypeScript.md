@@ -1,4 +1,59 @@
-t-koa是基于 TypeScript 的，和 koa 略有不同，您需要了解某些值的类型才能更好地工作：
+## TypeScript
+为了使用 typescript 著名的类型检查，您需要定义一些接口：
+
+```typescript
+import tKoa = require('tkoa');
+
+// 定义接口
+interface ctx {
+    response: {
+        end: Function
+    }
+}
+
+const app = new tKoa();
+
+// 响应
+app.use((ctx: ctx) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
+或者你也可以这样写：
+
+```typescript
+import tKoa = require('tkoa');
+
+const app = new tKoa();
+
+// 响应的同时定义接口
+app.use((ctx: {response: {end: Function}}) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
+如果你不需要良好的编码风格和类型检查，您也可以直接使用 `any` 类型：
+
+```typescript
+import tKoa = require('tkoa');
+
+const app = new tKoa();
+
+// 响应的同时定义接口
+app.use((ctx: any) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
+如果您了解需要更详细的信息，请访问 **[typescript官网](https://www.tslang.cn/)**
+
+**由于t-koa是基于 TypeScript 的，所以您需要了解某些值的类型才能更好地工作：**
 
 ## Context
 ### API
@@ -149,43 +204,3 @@ ctx.type = 'png';
 * ctx.remove(field)
 * ctx.lastModified=
 * ctx.etag=
-
-## TypeScript
-为了使用 typescript 著名的类型检查，您需要定义一些接口：
-
-```typescript
-import tKoa = require('tkoa');
-
-// 定义接口
-interface ctx {
-    response: {
-        end: Function
-    }
-}
-
-const app = new tKoa();
-
-// 响应
-app.use((ctx: ctx) => {
-    ctx.response.end('Hello T-koa!');
-});
-
-app.listen(3000);
-```
-
-或者你也可以这样写：
-
-```typescript
-import tKoa = require('tkoa');
-
-const app = new tKoa();
-
-// 响应的同时定义接口
-app.use((ctx: {response: {end: Function}}) => {
-    ctx.response.end('Hello T-koa!');
-});
-
-app.listen(3000);
-```
-
-如果您了解需要更详细的信息，请访问 **[typescript官网](https://www.tslang.cn/)**
