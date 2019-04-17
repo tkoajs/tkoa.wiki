@@ -1,6 +1,61 @@
-The Typescript version of t-koa is slightly different, you need to understand some types of values to work better.
+## TypeScript
+In order to use typescript famous type checking, you need to define some interfaces:
+
+```typescript
+import tKoa = require('tkoa');
+
+// defined interface
+interface ctx {
+    response: {
+        end: Function
+    }
+}
+
+const app = new tKoa();
+
+// response
+app.use((ctx: ctx) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
+Or you can write like this:
+
+```typescript
+import tKoa = require('tkoa');
+
+const app = new tKoa();
+
+// response and defined interface
+app.use((ctx: {response: {end: Function}}) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
+If you don't need a type checking system, you can also use the `any` type directly **(although we don't recommend it)**:
+
+```typescript
+import tKoa = require('tkoa');
+
+const app = new tKoa();
+
+// The any type is used here
+app.use((ctx: any) => {
+    ctx.response.end('Hello T-koa!');
+});
+
+app.listen(3000);
+```
+
+If you need more detailed information, please visit **[typescript official website](http://www.typescriptlang.org/)**
 
 ## Context
+**Because t-koa is based on TypeScript, you need to know the types of certain values to work better:**
+
 ### API
 * ctx.req [object]
 * ctx.res [object]
@@ -149,43 +204,3 @@ ctx.type = 'png';
 * ctx.remove(field)
 * ctx.lastModified=
 * ctx.etag=
-
-## TypeScript
-In order to use typescript famous type checking, you need to define some interfaces:
-
-```typescript
-import tKoa = require('tkoa');
-
-// defined interface
-interface ctx {
-    response: {
-        end: Function
-    }
-}
-
-const app = new tKoa();
-
-// response
-app.use((ctx: ctx) => {
-    ctx.response.end('Hello T-koa!');
-});
-
-app.listen(3000);
-```
-
-Or you can write like this:
-
-```typescript
-import tKoa = require('tkoa');
-
-const app = new tKoa();
-
-// response and defined interface
-app.use((ctx: {response: {end: Function}}) => {
-    ctx.response.end('Hello T-koa!');
-});
-
-app.listen(3000);
-```
-
-If you need more detailed information, please visit **[typescript official website](http://www.typescriptlang.org/)**
