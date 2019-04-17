@@ -43,7 +43,7 @@ import tKoa = require('tkoa');
 
 const app = new tKoa();
 
-// 响应的同时定义接口
+// 这里使用了 any 类型
 app.use((ctx: any) => {
     ctx.response.end('Hello T-koa!');
 });
