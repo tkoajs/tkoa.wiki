@@ -36,7 +36,7 @@ app.use((ctx: {response: {end: Function}}) => {
 app.listen(3000);
 ```
 
-如果你不需要类型检查系统，您也可以直接使用 `any` 类型**（虽然我们并不推荐）**：
+如果你不需要类型检查系统，您也可以直接使用 `any` 类型 **（虽然我们并不推荐）**：
 
 ```typescript
 import tKoa = require('tkoa');
